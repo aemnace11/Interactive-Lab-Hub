@@ -63,8 +63,6 @@ NYC splits waste into four bins, and every resident is now required to separate 
 | Cartons, metal, glass, hard plastic | Bottles & cans |
 | Soft plastic (bags, wrappers), foam | Trash |
 
-Model accuracy on test objects it never trained on: [FILL IN]
-
 ### Decision flow
 
 ```mermaid
@@ -131,7 +129,6 @@ The Servo pHAT sits at the end of the Qwiic chain and has its own USB-C power fo
 
 **Final assembly.** I mounted the Pi upside down inside the console so its power cable would fit, and glued the buttons behind the console's front edge. I mounted the servo behind the printed dial, attached the needle and calibrated it to point at each bin. I ended up using a different LED strip, so I retook the training photos inside the finished box and retrained the model.
 
-![PHOTO: inside the console](images/v6_console_inside.jpg)
 
 ## 4. Code and design files
 
@@ -172,15 +169,12 @@ python whichbin.py             # run the station
 
 ## 5. Testing
 
-**User testing video:** [PASTE LINK]
-
-![PHOTO: someone using the station](images/test_1.jpg)
+**User testing videos from the final project show:** [PASTE LINK]
 
 ### User testing
 
 - **Design review:** a friend looked at my 3D model, which led to the slanted console (see the design process above).
-- **Final show:** the show was science-fair style. People walked up, picked an item from a pile of test trash I brought, set it on the plate and watched the needle. When it asked a question, they answered with the buttons. Every scan was logged.
-- **Results:** [FILL IN: how many people tried it, how many scans, how many questions it asked, and how many landed in the right bin]
+- **Final show:** People walked up, picked an item from a pile of test trash I brought, set it on the plate and watched the needle. When it asked a question, they answered with the buttons. However, a few users did not know the timing of when to press the buttons because they couldn't see the Pi screen with the question. Many people thought that the buttons existed to confirm if the device guessed the correct bin for the item. 
 
 ### User feedback
 
@@ -191,5 +185,5 @@ python whichbin.py             # run the station
 ### What I'd change next
 
 - **Make it work at any table height.** The console was angled for someone standing over a low table. Next time I'd make the angle adjustable, or show the question up by the dial where everyone can see it.
-- **Label the buttons.** I'd print YES and NO on them and only light them up when there's a question, so nobody mistakes them for "confirm."
+- **Label the buttons.** Only light them up when there's a question, so nobody mistakes them for "confirm."
 - **Make it a game.** After the needle lands, the screen would ask "Did you guess right?" and keep score, so people want to try another item.
