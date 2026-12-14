@@ -106,7 +106,7 @@ The Servo pHAT sits at the end of the Qwiic chain and has its own USB-C power fo
 ![Smart Tower Sketch](images/smart_tower_sketch.png)
 ![Which Bin Sketch](images/which_bin_sketches.png)
 
-**First design.** I modeled a wall-mounted station with a ledge to set items on and a needle dial. I realized the open sides would let room light change every photo, which would throw off the model, so I moved to an enclosed box with its own lighting.
+**First design.** I modeled a wall-mounted station with a ledge to set items on and a needle dial. I realized the open sides would let room light change every photo, which would throw off the model, so I moved to an enclosed box with its own lighting. This is a screenshot of the 3d model. 
 
 ![3D model](images/v1_model.png)
 
