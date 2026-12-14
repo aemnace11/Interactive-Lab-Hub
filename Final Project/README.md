@@ -113,6 +113,8 @@ The Servo pHAT sits at the end of the Qwiic chain and has its own USB-C power fo
 
 ![PHOTO: cardboard prototype](images/v2_cardboard.jpg)
 
+**Feedback that changed the design.** When I showed my 3D model to a friend, we realized that when you stand over the device, you can't see the Pi screen and the buttons at the same time. You'd have to crouch down. Standing over it is the natural position when putting trash in, especially on a lower table. So I built a slanted console at the front that angles the screen and buttons up toward the person.
+
 **Trying to 3D print it.** My plan was to 3D print the final enclosure as one piece, along with the dial and needle. The dial and needle came out fine, but the box failed partway through when the layers shifted. Reprinting would take many hours with the same risk of failing again. As a part-time student, I didn't have that time, so I switched to foam board.
 
 ![PHOTO: the failed print](images/v3_failed_print.jpg)
@@ -120,10 +122,6 @@ The Servo pHAT sits at the end of the Qwiic chain and has its own USB-C power fo
 **Building with foam board.** I constructed a box from foam board with an opening on the front for placing items, and glued the gray plate to the floor. I made a lid that holds the LED strip and the camera underneath it.
 
 ![PHOTO: the foam-board box](images/v4_foam_box.jpg)
-
-**Feedback that changed the design.** When I showed my 3D model to a friend, we realized that when you stand over the device, you can't see the Pi screen and the buttons at the same time. You'd have to crouch down. Standing over it is the natural position when putting trash in, especially on a lower table. So I built a slanted console at the front that angles the screen and buttons up toward the person.
-
-![RENDER: the design before and after the slanted console](images/v5_console.png)
 
 **Simplifying the top.** With the console added, the top had too many layers, and the instructions on the front just repeated what the screen says. I switched to a flat lid and removed the extra text.
 
