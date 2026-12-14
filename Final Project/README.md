@@ -128,7 +128,7 @@ The Servo pHAT sits at the end of the Qwiic chain and has its own USB-C power fo
 
 ## 4. Code and design files
 
-All the code that runs on the Pi is in [`code/`](code/). The 3D print files and printable art are in [`cad/`](cad/).
+All the code that runs on the Pi is in [`code/`](code/). 
 
 | File | What it does |
 | --- | --- |
