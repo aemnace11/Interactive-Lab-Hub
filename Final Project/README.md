@@ -4,7 +4,7 @@
 
 Which Bin? is a sorting station that tells you which NYC bin your trash goes in. Set an item on the plate inside the box, and a needle swings to **Compost, Paper, Bottles & cans, or Trash**. If it isn't sure, it asks you a yes/no question.
 
-![Final Show](images/final_show.jpg)
+![Final Show](images/final_show.jpeg)
 
 ## 1. Project plan
 
