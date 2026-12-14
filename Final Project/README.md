@@ -97,36 +97,36 @@ The Servo pHAT sits at the end of the Qwiic chain and has its own USB-C power fo
 
 ### Demo videos
 
-**Full demo:** [PASTE LINK]
+**Full demo:** https://youtu.be/CfROpLEpLHM 
 
 ## 3. Documentation of design process
 
 **Choosing the idea.** My first concept was Korra's Smart Tower, a cat toy. The project had to be tested with people, so I switched to Which Bin?, something classmates could actually try.
 
-![SKETCH: concept sketches](images/sketches.jpg)
+![Smart Tower Sketch](images/smart_tower_sketch.pdf)
+![Which Bin Sketch](images/which_bin_sketches.pdf)
 
 **First design.** I modeled a wall-mounted station with a ledge to set items on and a needle dial. I realized the open sides would let room light change every photo, which would throw off the model, so I moved to an enclosed box with its own lighting.
 
-![RENDER: first 3D model](images/v1_model.png)
+![3D model](images/v1_model.png)
 
 **Cardboard prototype.** I built a cardboard box with the camera looking down at a gray plate and an LED strip inside. I tested a few camera heights with a printed focus chart and picked the one that was sharp but still fit a whole item. With this prototype I took my first training photos, trained the model and got the whole loop working for the functional check-off.
 
-![PHOTO: cardboard prototype](images/v2_cardboard.jpg)
-
-**Feedback that changed the design.** When I showed my 3D model to a friend, we realized that when you stand over the device, you can't see the Pi screen and the buttons at the same time. You'd have to crouch down. Standing over it is the natural position when putting trash in, especially on a lower table. So I built a slanted console at the front that angles the screen and buttons up toward the person.
+![Cardboard prototype](images/v2_cardboard.jpg)
 
 **Trying to 3D print it.** My plan was to 3D print the final enclosure as one piece, along with the dial and needle. The dial and needle came out fine, but the box failed partway through when the layers shifted. Reprinting would take many hours with the same risk of failing again. As a part-time student, I didn't have that time, so I switched to foam board.
 
-![PHOTO: the failed print](images/v3_failed_print.jpg)
+![Failed print](images/v3_failed_print.jpeg)
+
+**Feedback that changed the design.** When I showed my 3D print file to a friend, we realized that when you stand over the device, you can't see the Pi screen and the buttons at the same time. You'd have to crouch down. Standing over it is the natural position when putting trash in, especially on a lower table. So I built a slanted console at the front that angles the screen and buttons up toward the person.
 
 **Building with foam board.** I constructed a box from foam board with an opening on the front for placing items, and glued the gray plate to the floor. I made a lid that holds the LED strip and the camera underneath it.
-
-![PHOTO: the foam-board box](images/v4_foam_box.jpg)
 
 **Simplifying the top.** With the console added, the top had too many layers, and the instructions on the front just repeated what the screen says. I switched to a flat lid and removed the extra text.
 
 **Final assembly.** I mounted the Pi upside down inside the console so its power cable would fit, and glued the buttons behind the console's front edge. I mounted the servo behind the printed dial, attached the needle and calibrated it to point at each bin. I ended up using a different LED strip, so I retook the training photos inside the finished box and retrained the model.
 
+![Final box](images/front_view.jpeg)
 
 ## 4. Code and design files
 
