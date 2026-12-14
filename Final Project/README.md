@@ -144,7 +144,7 @@ All the code that runs on the Pi is in [`code/`](code/).
 
 **To recreate it:**
 
-1. Build the box, lid and console from foam board, and print the dial and needle from `cad/`.
+1. Build the box, lid and console from foam board, and 3d-print the dial and needle.
 2. Wire it as shown in the wiring diagram above.
 3. Install the software and stop the course's screen service:
 
@@ -165,7 +165,7 @@ python whichbin.py             # run the station
 
 ## 5. Testing
 
-**User testing videos from the final project show:** [PASTE LINK]
+**User testing videos from the final project show:** https://youtu.be/rhjePjUaGJA
 
 ### User testing
 
@@ -181,5 +181,5 @@ python whichbin.py             # run the station
 ### What I'd change next
 
 - **Make it work at any table height.** The console was angled for someone standing over a low table. Next time I'd make the angle adjustable, or show the question up by the dial where everyone can see it.
-- **Label the buttons.** Only light them up when there's a question, so nobody mistakes them for "confirm."
+- **Refunction the buttons.** Only light them up when there's a question, so nobody mistakes them for "confirm."
 - **Make it a game.** After the needle lands, the screen would ask "Did you guess right?" and keep score, so people want to try another item.
