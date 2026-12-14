@@ -103,8 +103,8 @@ The Servo pHAT sits at the end of the Qwiic chain and has its own USB-C power fo
 
 **Choosing the idea.** My first concept was Korra's Smart Tower, a cat toy. The project had to be tested with people, so I switched to Which Bin?, something classmates could actually try.
 
-![Smart Tower Sketch](images/smart_tower_sketch.pdf)
-![Which Bin Sketch](images/which_bin_sketches.pdf)
+![Smart Tower Sketch](images/smart_tower_sketch.png)
+![Which Bin Sketch](images/which_bin_sketches.png)
 
 **First design.** I modeled a wall-mounted station with a ledge to set items on and a needle dial. I realized the open sides would let room light change every photo, which would throw off the model, so I moved to an enclosed box with its own lighting.
 
